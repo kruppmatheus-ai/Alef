@@ -1,0 +1,6 @@
+{
+  "name": "Ápice",
+  "description": "App mediador gamificado para introvertidos cobrarem dívidas e interagirem, inspirado no Duolingo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
